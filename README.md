@@ -682,7 +682,7 @@ if you can identify the runtime complexity of different algorithms. It's a super
 
   - [X] [Stacks (video)](https://www.coursera.org/lecture/data-structures/stacks-UdKzQ)
   - [X] [[Review] Stacks in 3 minutes (video)](https://youtu.be/KcT3aVgrrpU)
-  - [ ] Will not implement. Implementing with the array is trivial
+  - [X] Will not implement. Implementing with the array is trivial
 - ### Queue
 
   - [ ] [Queue (video)](https://www.coursera.org/lecture/data-structures/queues-EShpq)
